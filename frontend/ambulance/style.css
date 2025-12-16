@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f4f6f9;
+}
+
+/* HEADER */
+header {
+    background: #d62828;
+    color: white;
+    padding: 15px 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+    height: calc(100vh - 60px);
+}
+
+/* CONTROL PANEL */
+.control-panel {
+    width: 360px;
+    background: white;
+    padding: 20px;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+    overflow-y: auto;
+}
+
+.control-panel label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 12px;
+    display: block;
+}
+
+.control-panel input,
+.control-panel textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.control-panel textarea {
+    height: 80px;
+    resize: none;
+}
+
+/* BUTTONS */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    border: none;
+}
+
+button.primary {
+    background: #1d3557;
+    color: white;
+}
+
+button.secondary {
+    background: #2a9d8f;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* ROUTE OPTIONS */
+.routes-box {
+    margin-top: 15px;
+}
+
+.routes-box button {
+    background: #e9ecef;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+/* MAP */
+#map {
+    flex: 1;
+}
+
+
+.eta-box {
+    margin-top: 15px;
+    padding: 12px;
+    background: #f1faee;
+    border-left: 5px solid #1d3557;
+    border-radius: 6px;
+}
+
+.eta-box p {
+    margin: 5px 0;
+    font-size: 14px;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ambulance Control Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    🚑 Suraksha Path – Ambulance Control Panel
+</header>
+
+<div class="container">
+
+    <!-- LEFT CONTROL PANEL -->
+    <div class="control-panel">
+
+        <label for="start">Start Location</label>
+        <input type="text" id="start" placeholder="Enter pickup location">
+
+        <label for="end">Destination (Hospital)</label>
+        <input type="text" id="end" placeholder="Enter hospital name">
+
+        <label for="condition">Patient Condition</label>
+        <textarea id="condition" placeholder="Describe patient condition"></textarea>
+
+        <button class="primary" onclick="submitTrip()">Get Routes</button>
+        <button class="secondary" onclick="startAmbulance()">Start Ambulance</button>
+
+        <!-- ETA & DISTANCE -->
+        <div class="eta-box" id="etaBox">
+            <strong>Route Info</strong>
+            <p id="distanceText">Distance: --</p>
+            <p id="etaText">ETA: --</p>
+        </div>
+
+        <!-- ROUTE OPTIONS -->
+        <div id="route-options" class="routes-box"></div>
+    </div>
+
+    <!-- MAP -->
+    <div id="map"></div>
+
+</div>
+
+<script src="script.js"></script>
+<script
+  src="https://maps.googleapis.com/maps/api/js?key=YourAPIKEY&libraries=places&callback=initMap"
+  async defer>
+</script>
+
+</body>
+</html>

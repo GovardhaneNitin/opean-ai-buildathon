@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    🏥 Suraksha Path – Hospital Emergency Dashboard
+</header>
+
+<div class="dashboard">
+
+    <div class="card status-card">
+        <h3>🚑 Ambulance Status</h3>
+        <p id="status" class="status-badge">--</p>
+    </div>
+
+    <div class="card location-card">
+        <h3>📍 Live Location</h3>
+        <p>Latitude: <span id="lat">--</span></p>
+        <p>Longitude: <span id="lng">--</span></p>
+    </div>
+
+    <div class="card eta-card">
+        <h3>⏱ ETA & Distance</h3>
+        <p>ETA: <strong><span id="eta">--</span></strong></p>
+        <p>Distance: <strong><span id="distance">--</span></strong></p>
+    </div>
+
+    <div class="card condition-card">
+        <h3>🩺 Patient Condition</h3>
+        <p id="condition">--</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
